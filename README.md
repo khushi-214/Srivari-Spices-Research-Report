@@ -1,7 +1,7 @@
 # Srivari Spices & Foods Ltd (NSE: SSFL) — Equity Research
 Live: (https://srivari-spices-research-report.vercel.app/)
 
-An independent buy-side equity research initiation on **Srivari Spices & Foods Limited**, a fast-scaling Hyderabad-based South Indian FMCG spices and staples company listed on NSE SME (Emerge). All fundamental analysis, peer benchmarking, and valuation work are my own; the interactive web terminal was built with the help of AI.
+An independent buy-side equity research initiation on **Srivari Spices & Foods Limited**, a fast-scaling Hyderabad-based South Indian FMCG spices and staples company listed on NSE SME (Emerge). All fundamental analysis, peer benchmarking, and valuation work are my own; the interactive web coverage dashboard was built with the help of AI.
 
 ## Initiation Snapshot
 
@@ -18,7 +18,7 @@ An independent buy-side equity research initiation on **Srivari Spices & Foods L
 
 | Path | What it holds |
 | :--- | :--- |
-| `index.html` | Self-contained interactive Equity Research Terminal (HTML, CSS, JS, and Apache ECharts) |
+| `index.html` | Self-contained interactive Equity Research Coverage Dashboard (HTML, CSS, JS, and Apache ECharts) |
 | `assets/srivari-spices-research-report.pdf` | Complete 15-page equity research initiation report: industry TAM, capacity analysis, peer comps, valuation, beta regression, risks, and governance |
 | `assets/srivari-spices-valuation-model.xlsx` | Full Excel model: FY20–FY26 historical statements, ratio analysis, FY27E–FY30E forecasts, 2-year weekly NIFTY beta regression, and relative valuation |
 
